@@ -1,0 +1,25 @@
+{
+  "name": "figlets-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A lab playground for neuroscience dashboards: drag figlets widgets onto a grid, save layouts, and ask an agent for variants built from the dandiset in front of you.",
+  "scripts": {
+    "dev": "vite --port 5339",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@figlets/lib1": "file:vendor/figlets-lib1-0.5.0.tgz",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}
